@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.f0b42c11.css",
-    "main.js": "/static/js/main.01a2868d.js",
+    "main.js": "/static/js/main.fa2996ef.js",
     "static/js/415.ef37301a.chunk.js": "/static/js/415.ef37301a.chunk.js",
     "static/media/independence-day-bg.png": "/static/media/independence-day-bg.c13e0939d12fa883fad3.png",
     "static/media/skeleton.gif": "/static/media/skeleton.8d92c532ec418a34e57b.gif",
@@ -229,6 +229,7 @@
     "static/media/batch-action-2.jpg": "/static/media/batch-action-2.6fc19f67327dd44c8ec5.jpg",
     "static/media/form-validation-password-entering.jpg": "/static/media/form-validation-password-entering.995a4601b5c8aa86d069.jpg",
     "static/media/verify-input-on-blur.jpg": "/static/media/verify-input-on-blur.2107efc1a0bdb8b6d890.jpg",
+    "static/media/touch-target-sizes-for-hmi.png": "/static/media/touch-target-sizes-for-hmi.6afa477f8b5494d91e46.png",
     "static/media/action-at-row-end.jpg": "/static/media/action-at-row-end.fd51cf97f7284da515c5.jpg",
     "static/media/multi-tag-info-line.jpg": "/static/media/multi-tag-info-line.5db0566e5571c88bd4c7.jpg",
     "static/media/cyme-lvdat.png": "/static/media/cyme-lvdat.c7e3da7f1cd66e4e156c.png",
@@ -871,11 +872,11 @@
     "static/media/warning-two-color-dark.svg": "/static/media/warning-two-color-dark.b1b1ee9cc2a33b4027ed548ba280f1c9.svg",
     "static/media/developicon.svg": "/static/media/developicon.fc5a779dd79d0acb5e82a50c2c901b40.svg",
     "main.f0b42c11.css.map": "/static/css/main.f0b42c11.css.map",
-    "main.01a2868d.js.map": "/static/js/main.01a2868d.js.map",
+    "main.fa2996ef.js.map": "/static/js/main.fa2996ef.js.map",
     "415.ef37301a.chunk.js.map": "/static/js/415.ef37301a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f0b42c11.css",
-    "static/js/main.01a2868d.js"
+    "static/js/main.fa2996ef.js"
   ]
 }
